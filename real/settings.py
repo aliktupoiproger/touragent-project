@@ -25,7 +25,9 @@ SECRET_KEY = 'django-insecure-b6bstwu=cz_)#nlw8bov8@23p*!77+))hje*#z4fi8)uger)qe
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'touragent-project.onrender.com'
+]
 
 
 # Application definition
